@@ -1,5 +1,3 @@
-# Find Locators in 15 different ways 
-
 **Why this Topic ?**
 
 * Technology Independent
